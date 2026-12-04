@@ -1,0 +1,28 @@
+[project]
+name = "gerenciador-tarefas-cli"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "lulavalenca",email = "lulavalencafilho@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "typer (>=0.29.3,<0.30.0)",
+    "rich (>=15.0.0,<16.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "gerenciador_tarefas_cli", from = "src"}]
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.2.0"
+pytest-cov = "^7.1.0"
+ruff = "^0.17.6"
+mypy = "^2.4.1"
+pre-commit = "^4.7.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
