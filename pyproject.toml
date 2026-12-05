@@ -12,6 +12,9 @@ dependencies = [
     "rich (>=15.0.0,<16.0.0)"
 ]
 
+[project.scripts]
+gerenciador-tarefas-cli = "gerenciador_tarefas_cli.cli:app"
+
 [tool.poetry]
 packages = [{include = "gerenciador_tarefas_cli", from = "src"}]
 
